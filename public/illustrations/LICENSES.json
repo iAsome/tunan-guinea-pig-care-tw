@@ -1,0 +1,18 @@
+{
+  "assets": [
+    {
+      "path": "/guinea-pig-mark.svg",
+      "origin": "ChatGPT handoff baseline-site/assets/guinea-pig-mark.svg",
+      "license": "Project original; see handoff COPYRIGHT_AND_ATTRIBUTION.md",
+      "modified": false,
+      "alt": "豚安天竺鼠標誌"
+    },
+    {
+      "path": "/og.png",
+      "origin": "Generated for this project with OpenAI image generation",
+      "license": "Project-generated asset",
+      "modified": false,
+      "alt": "豚安天竺鼠照護與急症分流社群預覽圖"
+    }
+  ]
+}

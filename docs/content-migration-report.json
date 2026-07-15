@@ -1,0 +1,10 @@
+{
+  "source": "../data/guinea-pig-data.json",
+  "destination": "data/guinea-pig-data.json",
+  "method": "verbatim-copy",
+  "before": { "triage": 15, "lifeStages": 4, "foods": 34, "diseases": 18, "drugs": 26, "herbs": 15, "sources": 23 },
+  "after": { "triage": 15, "lifeStages": 4, "foods": 34, "diseases": 18, "drugs": 26, "herbs": 15, "sources": 23 },
+  "lostIds": [],
+  "renamedIds": [],
+  "notes": ["No baseline record was edited; newer legal and evidence caveats live in the presentation and research report pending structured medical review."]
+}
